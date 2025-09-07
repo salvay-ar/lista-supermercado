@@ -1,0 +1,196 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #474747;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  text-align: center;
+  color: #f1f1f1;
+  margin-top: 20px;
+}
+.Comprados {
+  margin-top: 80px;
+}
+
+header {
+  margin-top: 80px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  padding: 20px;
+  background-color: #602222;
+  color: #f1f1f1;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+header h2 {
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+header p {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #f5dcdc;
+}
+
+header button {
+  background-color: #833232;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+header button:hover {
+  background-color: #9a4d4d;
+  transform: scale(1.05);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: #ffffff;
+  padding: 15px;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+}
+
+input,
+select {
+  padding: 8px 12px;
+  border: 1px solid #dfe6e9;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #6a1111;
+  box-shadow: 0 0 4px rgba(128, 50, 50, 0.5);
+}
+
+button {
+  padding: 8px 15px;
+  background-color: #6a1111;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: rgba(128, 50, 50, 0.5);
+}
+
+.Productos {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  padding: 12px 15px;
+  margin: 10px auto;
+  border-radius: 8px;
+  width: 700px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.4s ease forwards;
+  color: #2d3436;
+  gap: 20px;
+}
+
+.Productos .info {
+  display: flex;
+  gap: 50px;
+  flex: 1;
+}
+
+.Productos .Categoria {
+  font-style: italic;
+  color: #693939;
+}
+
+.Productos .acciones {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.Productos .acciones button {
+  padding: 6px 12px;
+  background-color: #7d2525;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.Productos .acciones button:hover {
+  background-color: #4c1610;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #343434;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+  z-index: 1000;
+}
+
+nav a {
+  color: #f5f5f5;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+  color: #e74c3c;
+  transform: scale(1.1);
+}
+
+nav a.active {
+  border-bottom: 2px solid #e74c3c;
+  color: #e74c3c;
+}
